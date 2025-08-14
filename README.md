@@ -15,7 +15,7 @@ Such a method can be applied to **art restoration, photo editing, and creative c
 - The surrounding parts of the image remain untouched to help the model learn to regenerate realistic content inside the masked area.
 
 ### Fine-Tuning with Stable Diffusion
-- **Base Model:** `StableDiffusionInpaintPipeline`
+- **Base Model:** StableDiffusionInpaintPipeline
 - **Trainable Modules:** UNet and VAE (full model weights updated)
 - **Inputs:** Image + Mask + Prompt
 - **Inpainting Process:** Model predicts the masked region using surrounding context.
